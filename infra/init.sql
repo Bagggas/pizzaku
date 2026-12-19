@@ -1,0 +1,3 @@
+CREATE DATABASE kitchen_db;
+CREATE DATABASE order_db;
+CREATE DATABASE search_db;
